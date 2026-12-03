@@ -5,6 +5,4 @@ title: Home
 
 ## About me
 
-[A sentence or two about what you study and what you like working on.] [One more
-sentence about what you are looking for: an internship, a research group, a team
-to build things with.]
+Sophomore studying Civil engineering at Cornell interested in sustainbility, structural engineering, and robotics. Electrical lead of Nexus Project Team, sustainability-focused robotics team creating autonomous beach-cleaning robot. Interested in Summer 2027 internship opportunities.
